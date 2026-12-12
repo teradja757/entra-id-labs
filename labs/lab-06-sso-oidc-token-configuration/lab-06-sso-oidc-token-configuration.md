@@ -97,7 +97,7 @@ Connected to Microsoft Graph with the scope needed to read app registration data
 
 ```powershell
 Connect-MgGraph -Scopes "Application.Read.All" `
-    -TenantId "b0275963-f730-47b9-90da-7ef6ea7da0f9" -UseDeviceCode
+    -TenantId "<tenant-id>" -UseDeviceCode
 ```
 
 ![PowerShell Connected](screenshots/07-powershell-connected.png)
@@ -124,7 +124,7 @@ $app = Get-MgApplication -Filter "DisplayName eq 'PowerBI'"
 | Property | Value | What It Confirms |
 |---|---|---|
 | DisplayName | PowerBI | Correct app registration pulled |
-| AppId | 72e1afe4-1e61-454e-be25-ff0847aac78a | Matches the App Registration from Lab 04 |
+| AppId | <app-client-id> | Matches the App Registration from Lab 04 |
 | GroupMembershipClaims | SecurityGroup | Security group claim is configured and active |
 | SignInAudience | AzureADMyOrg | App is single-tenant, scoped to Mitchell's Cloud Services only |
 

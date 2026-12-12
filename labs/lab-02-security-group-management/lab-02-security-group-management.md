@@ -108,7 +108,7 @@ Connected to Microsoft Graph with the scopes needed for group management:
 
 ```powershell
 Connect-MgGraph -Scopes "Group.ReadWrite.All", "GroupMember.ReadWrite.All" `
-    -TenantId "b0275963-f730-47b9-90da-7ef6ea7da0f9" -UseDeviceCode
+    -TenantId "<tenant-id>" -UseDeviceCode
 ```
 
 ![PowerShell Connected](screenshots/10-powershell-connected.png)
@@ -139,9 +139,9 @@ Added three members to the newly created group by UPN. The script resolves each 
 $groupId = $group.Id
 
 $members = @(
-    "jordan.white@teradja757gmail.onmicrosoft.com",
-    "malik.lewis@teradja757gmail.onmicrosoft.com",
-    "marcus.williams@teradja757gmail.onmicrosoft.com"
+    "jordan.white@yourtenant.onmicrosoft.com",
+    "malik.lewis@yourtenant.onmicrosoft.com",
+    "marcus.williams@yourtenant.onmicrosoft.com"
 )
 
 foreach ($upn in $members) {
