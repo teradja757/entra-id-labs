@@ -25,7 +25,7 @@ The risk with guest access is sprawl. Guests get invited, the project ends, and 
 | Field | Value |
 |-------|-------|
 | Display name | Guest - Tee Mitchell |
-| Email | whosthatnumber7@gmail.com |
+| Email | guest.user@example.com |
 | User type | Guest |
 | Creation type | Invitation |
 | Group assigned | SG-CA-MFA |
@@ -45,7 +45,7 @@ Navigated to Entra ID > Users and filtered by User type == Guest to confirm no g
 Clicked New user and selected Invite external user from the dropdown. The B2B invite flow has four tabs - Basics, Properties, Assignments, and Review + invite. Worth walking through each one rather than skipping straight to send.
 
 ![Guest Invite Form](screenshots/02-guest-invite-form.png)
-*Basics tab - Email set to whosthatnumber7@gmail.com, Display name set to Guest - Tee Mitchell, Send invite message enabled, Invite redirect URL auto-populated with the tenant's My Applications URL.*
+*Basics tab - Email set to guest.user@example.com, Display name set to Guest - Tee Mitchell, Send invite message enabled, Invite redirect URL auto-populated with the tenant's My Applications URL.*
 
 ### Step 3 - Configure Properties
 
@@ -94,7 +94,7 @@ Connected to Microsoft Graph with the scope needed to read user data:
 
 ```powershell
 Connect-MgGraph -Scopes "User.Read.All" `
-    -TenantId "b0275963-f730-47b9-90da-7ef6ea7da0f9" -UseDeviceCode
+    -TenantId "<tenant-id>" -UseDeviceCode
 ```
 
 ### Validate Guest Users and Group Memberships

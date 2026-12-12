@@ -59,7 +59,7 @@ Connected to Microsoft Graph with the scope required to read role assignment dat
 
 ```powershell
 Connect-MgGraph -Scopes "RoleManagement.Read.Directory" `
-    -TenantId "b0275963-f730-47b9-90da-7ef6ea7da0f9" -UseDeviceCode
+    -TenantId "<tenant-id>" -UseDeviceCode
 ```
 
 ![PowerShell Connected](screenshots/06-powershell-connected.png)

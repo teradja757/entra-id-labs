@@ -53,10 +53,10 @@ Clicked Register.
 
 | Field | Value |
 |-------|-------|
-| Application (client) ID | `72e1afe4-1e61-454e-be25-ff0847aac78a` |
-| Object ID | `ae7847d3-a9d2-47ea-9f83-d4b4eead6aca` |
-| Directory (tenant) ID | `b0275963-f730-47b9-90da-7ef6ea7da0f9` |
-| Service Principal ID | `a9048aab-11a8-47f1-b979-32f0a1750708` |
+| Application (client) ID | `<app-client-id>` |
+| Object ID | `<app-object-id>` |
+| Directory (tenant) ID | `<tenant-id>` |
+| Service Principal ID | `<service-principal-id>` |
 
 ### Step 3 Configure API Permissions
 
@@ -166,7 +166,7 @@ Connected to Microsoft Graph with the scopes needed to read app registration and
 
 ```powershell
 Connect-MgGraph -Scopes "Application.Read.All", "AppRoleAssignment.ReadWrite.All" `
-    -TenantId "b0275963-f730-47b9-90da-7ef6ea7da0f9" -UseDeviceCode
+    -TenantId "<tenant-id>" -UseDeviceCode
 ```
 
 ![PowerShell Connected](screenshots/15-powershell-connected.png)
@@ -208,15 +208,15 @@ Write-Host "Report exported to C:\MCS_PowerBI_Assignments.csv"
 
 | UserName | UserUPN | RoleName | RoleValue |
 |----------|---------|----------|-----------|
-| Teradja Mitchell | `teradja757_gmail.com#EXT#@teradja757gmail.onmicrosoft.com` | PowerBI Admins | `PowerBI.Admin` |
-| Imani King | `imani.king@teradja757gmail.onmicrosoft.com` | PowerBI Admins | `PowerBI.Admin` |
-| DeShawn Scott | `deshawn.scott@teradja757gmail.onmicrosoft.com` | PowerBI Admins | `PowerBI.Admin` |
-| James Carter | `james.carter@teradja757gmail.onmicrosoft.com` | PowerBI Users | `PowerBI.User` |
-| Marcus Williams | `marcus.williams@teradja757gmail.onmicrosoft.com` | PowerBI Users | `PowerBI.User` |
-| Andre Thompson | `andre.thompson@teradja757gmail.onmicrosoft.com` | PowerBI Users | `PowerBI.User` |
-| Brianna Davis | `brianna.davis@teradja757gmail.onmicrosoft.com` | PowerBI Users | `PowerBI.User` |
-| Nadia Allen | `nadia.allen@teradja757gmail.onmicrosoft.com` | PowerBI Users | `PowerBI.User` |
-| Simone Nelson | `simone.nelson@teradja757gmail.onmicrosoft.com` | PowerBI Users | `PowerBI.User` |
+| Teradja Mitchell | `teradja757_gmail.com#EXT#@yourtenant.onmicrosoft.com` | PowerBI Admins | `PowerBI.Admin` |
+| Imani King | `imani.king@yourtenant.onmicrosoft.com` | PowerBI Admins | `PowerBI.Admin` |
+| DeShawn Scott | `deshawn.scott@yourtenant.onmicrosoft.com` | PowerBI Admins | `PowerBI.Admin` |
+| James Carter | `james.carter@yourtenant.onmicrosoft.com` | PowerBI Users | `PowerBI.User` |
+| Marcus Williams | `marcus.williams@yourtenant.onmicrosoft.com` | PowerBI Users | `PowerBI.User` |
+| Andre Thompson | `andre.thompson@yourtenant.onmicrosoft.com` | PowerBI Users | `PowerBI.User` |
+| Brianna Davis | `brianna.davis@yourtenant.onmicrosoft.com` | PowerBI Users | `PowerBI.User` |
+| Nadia Allen | `nadia.allen@yourtenant.onmicrosoft.com` | PowerBI Users | `PowerBI.User` |
+| Simone Nelson | `simone.nelson@yourtenant.onmicrosoft.com` | PowerBI Users | `PowerBI.User` |
 
 ## Compliance Mapping
 
